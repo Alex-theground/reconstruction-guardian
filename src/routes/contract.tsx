@@ -8,12 +8,12 @@ export const Route = createFileRoute("/contract")({
     meta: [
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
-      { title: "계약 안내 — 바른집행" },
+      { title: "조합감사 계약 안내 — 바른집행" },
       {
         name: "description",
-        content: "월정 수수료 기반의 프리랜서 감독 계약 조건과 표준 약정 내용.",
+        content: "재건축·재개발 조합감사의 월정 수수료 기반 프리랜서 계약 조건과 표준 약정 내용.",
       },
-      { property: "og:title", content: "계약 안내 — 바른집행" },
+      { property: "og:title", content: "조합감사 계약 안내 — 바른집행" },
       {
         property: "og:description",
         content: "조합 규모별 월정 수수료 및 표준 계약 조건.",

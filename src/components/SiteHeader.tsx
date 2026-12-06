@@ -9,10 +9,10 @@ const nav = [
   { to: "/", label: "홈" },
   { to: "/cases", label: "왜 필요한가" },
   { to: "/simulator", label: "손실 시뮬레이터" },
-  { to: "/services", label: "서비스" },
-  { to: "/apartment-audit", label: "아파트감사" },
-  { to: "/process", label: "감독 프로세스" },
-  { to: "/contract", label: "계약 안내" },
+  { to: "/association-audit", label: "조합감사" },
+  { to: "/apartment-audit", label: "아파트 외부감사" },
+  { to: "/process", label: "조합감사 절차" },
+  { to: "/contract", label: "조합감사 계약" },
   { to: "/contact", label: "문의" },
 ] as const;
 

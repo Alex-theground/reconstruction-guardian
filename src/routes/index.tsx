@@ -68,10 +68,10 @@ function Home() {
                 계약 조건 보기 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link
-                to="/services"
+                to="/association-audit"
                 className="inline-flex items-center gap-2 rounded-sm border border-primary-foreground/30 px-7 py-4 text-sm font-medium text-primary-foreground transition-all hover:bg-primary-foreground/10"
               >
-                서비스 상세
+                조합감사 안내
               </Link>
             </div>
           </div>
@@ -260,10 +260,10 @@ function Home() {
               <h2 className="mt-4 font-serif text-4xl md:text-5xl">두 가지 감독 영역</h2>
             </div>
             <Link
-              to="/services"
+              to="/association-audit"
               className="hidden items-center gap-2 text-sm text-foreground/70 hover:text-foreground md:inline-flex"
             >
-              전체 서비스 <ArrowRight className="h-4 w-4" />
+              조합감사 자세히 보기 <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
 

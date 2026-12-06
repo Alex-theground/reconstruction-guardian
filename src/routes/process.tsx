@@ -6,12 +6,12 @@ export const Route = createFileRoute("/process")({
     meta: [
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
-      { title: "감독 프로세스 — 바른집행" },
+      { title: "조합감사 프로세스 — 바른집행" },
       {
         name: "description",
         content: "월간 정기 감독 사이클: 자료 수집부터 조합원 보고까지의 전 과정.",
       },
-      { property: "og:title", content: "감독 프로세스 — 바른집행" },
+      { property: "og:title", content: "조합감사 프로세스 — 바른집행" },
       {
         property: "og:description",
         content: "월간 정기 감독 사이클의 5단계 프로세스.",
@@ -59,8 +59,8 @@ function ProcessPage() {
     <PageShell>
       <PageHero
         eyebrow="Process"
-        title="매월 반복되는 5단계 감독 사이클."
-        description="일회성 감사가 아닌, 사업이 종료될 때까지 매월 반복되는 정형화된 프로세스로 조합 운영을 감독합니다."
+        title="매월 반복되는 5단계 조합감사 사이클."
+        description="재건축·재개발 조합의 사업이 종료될 때까지 매월 반복되는 정형화된 프로세스로 조합 운영을 감독합니다."
       />
 
       <section className="py-24 md:py-32">

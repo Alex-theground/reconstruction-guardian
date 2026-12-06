@@ -6,3 +6,4 @@
 - [ ] Finish Telegram notification setup (deferred by user): user must message @dh_agentsbot once, then fetch chat_id via getUpdates and set TELEGRAM_CHAT_ID secret.
 - [x] Check contact details, submit both service types, and verify saved inquiries (two clearly labeled test inquiries saved; no runtime errors or mobile overflow).
 - [ ] Replace unverified contact phone, old-brand email, and incomplete office address once the user supplies actual details.
+- [x] Separate association audit and apartment external audit into dedicated pages, navigation labels, and contact options.

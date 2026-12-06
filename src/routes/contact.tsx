@@ -12,7 +12,7 @@ export const Route = createFileRoute("/contact")({
       { title: "문의 — 바른집행" },
       {
         name: "description",
-        content: "재건축 조합 회계 감독 서비스 상담 신청. 24시간 내 회신.",
+        content: "재건축·재개발 조합감사와 아파트 외부감사 상담 신청. 업무에 맞는 담당자가 검토 범위와 절차를 안내합니다.",
       },
       { property: "og:title", content: "문의 — 바른집행" },
       { property: "og:description", content: "상담 및 제안서 요청." },
@@ -57,8 +57,8 @@ function ContactPage() {
     <PageShell>
       <PageHero
         eyebrow="Contact"
-        title="조합의 미래를 위한 첫 대화."
-        description="상담은 무료이며, 신청 후 영업일 기준 1일 이내에 담당 회계사가 직접 연락드립니다."
+        title="조합과 아파트 운영을 위한 첫 대화."
+        description="조합감사와 아파트 외부감사 중 필요한 업무를 선택해 주세요. 상담은 무료이며, 신청 후 영업일 기준 1일 이내에 담당 회계사가 직접 연락드립니다."
       />
 
       <section className="py-24">
@@ -113,8 +113,8 @@ function ContactPage() {
                     <Field label="상담 희망 업무" required>
                       <select name="serviceType" className={inputCls} defaultValue="" required>
                         <option value="" disabled>선택</option>
-                        <option>재건축·재개발 조합 운영 감독</option>
-                        <option>아파트감사 (관리비·장기수선충당금 점검)</option>
+                        <option>재건축·재개발 조합감사</option>
+                        <option>아파트 외부감사 (관리비·장기수선충당금 점검)</option>
                       </select>
                     </Field>
 

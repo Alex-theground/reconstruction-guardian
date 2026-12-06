@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ApartmentAuditRouteImport } from './routes/apartment-audit'
+import { Route as AssociationAuditRouteImport } from './routes/association-audit'
 import { Route as CasesRouteImport } from './routes/cases'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as ContractRouteImport } from './routes/contract'
@@ -28,6 +29,11 @@ const IndexRoute = IndexRouteImport.update({
 const ApartmentAuditRoute = ApartmentAuditRouteImport.update({
   id: '/apartment-audit',
   path: '/apartment-audit',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AssociationAuditRoute = AssociationAuditRouteImport.update({
+  id: '/association-audit',
+  path: '/association-audit',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CasesRoute = CasesRouteImport.update({
@@ -74,6 +80,7 @@ const AdminDashboardRoute = AdminDashboardRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/apartment-audit': typeof ApartmentAuditRoute
+  '/association-audit': typeof AssociationAuditRoute
   '/cases': typeof CasesRoute
   '/contact': typeof ContactRoute
   '/contract': typeof ContractRoute
@@ -86,6 +93,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/apartment-audit': typeof ApartmentAuditRoute
+  '/association-audit': typeof AssociationAuditRoute
   '/cases': typeof CasesRoute
   '/contact': typeof ContactRoute
   '/contract': typeof ContractRoute
@@ -99,6 +107,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/apartment-audit': typeof ApartmentAuditRoute
+  '/association-audit': typeof AssociationAuditRoute
   '/cases': typeof CasesRoute
   '/contact': typeof ContactRoute
   '/contract': typeof ContractRoute
@@ -113,6 +122,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/apartment-audit'
+    | '/association-audit'
     | '/cases'
     | '/contact'
     | '/contract'
@@ -125,6 +135,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/apartment-audit'
+    | '/association-audit'
     | '/cases'
     | '/contact'
     | '/contract'
@@ -137,6 +148,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/apartment-audit'
+    | '/association-audit'
     | '/cases'
     | '/contact'
     | '/contract'
@@ -150,6 +162,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   ApartmentAuditRoute: typeof ApartmentAuditRoute
+  AssociationAuditRoute: typeof AssociationAuditRoute
   CasesRoute: typeof CasesRoute
   ContactRoute: typeof ContactRoute
   ContractRoute: typeof ContractRoute
@@ -174,6 +187,13 @@ declare module '@tanstack/react-router' {
       path: '/apartment-audit'
       fullPath: '/apartment-audit'
       preLoaderRoute: typeof ApartmentAuditRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/association-audit': {
+      id: '/association-audit'
+      path: '/association-audit'
+      fullPath: '/association-audit'
+      preLoaderRoute: typeof AssociationAuditRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/cases': {
@@ -238,6 +258,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   ApartmentAuditRoute: ApartmentAuditRoute,
+  AssociationAuditRoute: AssociationAuditRoute,
   CasesRoute: CasesRoute,
   ContactRoute: ContactRoute,
   ContractRoute: ContractRoute,

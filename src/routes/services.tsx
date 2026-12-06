@@ -8,14 +8,14 @@ export const Route = createFileRoute("/services")({
     meta: [
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
-      { title: "서비스 — 바른집행" },
+      { title: "조합감사 세부 업무 — 바른집행" },
       {
         name: "description",
         content:
-          "조합 회계·지출 검토와 조합 운영 자금집행 검증, 두 가지 핵심 감독 서비스의 상세 내역.",
+          "재건축·재개발 조합의 회계·지출 검토와 조합 운영 자금집행 검증, 두 가지 조합감사 업무의 상세 내역.",
       },
-      { property: "og:title", content: "서비스 — 바른집행" },
-      { property: "og:description", content: "조합 회계 감독 서비스의 모든 항목." },
+      { property: "og:title", content: "조합감사 세부 업무 — 바른집행" },
+      { property: "og:description", content: "조합 회계·지출·자금집행 검토의 세부 항목." },
     ],
   }),
   component: ServicesPage,
@@ -97,9 +97,9 @@ function ServicesPage() {
   return (
     <PageShell>
       <PageHero
-        eyebrow="Services"
-        title="두 개의 축으로 조합을 지킵니다."
-        description="회계의 정확성과 자금집행의 타당성. 이 두 가지가 흔들리면 조합 전체가 흔들립니다. 바른집행은 두 영역 모두에 독립적이고 지속적인 감독을 제공합니다."
+        eyebrow="Association Audit"
+        title="조합감사, 두 개의 축으로 조합을 지킵니다."
+        description="재건축·재개발 조합의 회계 정확성과 자금집행 타당성을 점검하는 세부 업무입니다. 아파트 외부감사와는 대상과 절차를 별도로 정합니다."
       />
 
       <section className="py-24 md:py-32">

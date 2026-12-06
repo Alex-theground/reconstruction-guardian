@@ -30,11 +30,11 @@ export function SiteFooter() {
           <div>
             <h4 className="font-serif text-sm text-gold">서비스</h4>
             <ul className="mt-4 space-y-2 text-sm text-primary-foreground/70">
-              <li><Link to="/services">회계 검토</Link></li>
-              <li><Link to="/services">자금집행 검증</Link></li>
-              <li><Link to="/apartment-audit">아파트감사</Link></li>
-              <li><Link to="/process">감독 프로세스</Link></li>
-              <li><Link to="/contract">계약 조건</Link></li>
+              <li><Link to="/association-audit">조합감사</Link></li>
+              <li><Link to="/services">조합감사 세부 업무</Link></li>
+              <li><Link to="/apartment-audit">아파트 외부감사</Link></li>
+              <li><Link to="/process">조합감사 진행 절차</Link></li>
+              <li><Link to="/contract">조합감사 계약 조건</Link></li>
             </ul>
           </div>
 

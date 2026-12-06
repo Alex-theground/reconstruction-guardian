@@ -7,9 +7,9 @@ import apartmentImage from "@/assets/apartment-complex.jpg";
 export const Route = createFileRoute("/apartment-audit")({
   head: () => ({
     meta: [
-      { title: "아파트감사 — 관리비·장기수선충당금 점검 | 바른집행" },
+      { title: "아파트 외부감사 — 관리비·장기수선충당금 점검 | 바른집행" },
       { name: "description", content: "입주자대표회의와 관리사무소를 위한 아파트 관리비, 장기수선충당금, 공사·용역 계약 및 지출 증빙의 독립적 검토. 업무 범위와 보고 절차를 안내합니다." },
-      { property: "og:title", content: "아파트감사 — 바른집행" },
+      { property: "og:title", content: "아파트 외부감사 — 바른집행" },
       { property: "og:description", content: "입주민의 관리비와 공동 자산을 위한 독립적인 검토. 관리비·충당금·계약·지출 증빙을 함께 점검합니다." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -39,12 +39,12 @@ function ApartmentAuditPage() {
         <img src={apartmentImage} alt="공동 정원과 주거동이 있는 아파트 단지 이미지" width={1536} height={1024} className="absolute inset-0 -z-20 h-full w-full object-cover" />
         <div className="absolute inset-0 -z-10 bg-gradient-hero" />
         <div className="mx-auto max-w-7xl px-6 py-16 md:py-24">
-          <p className="text-sm text-gold">바른집행 · 공동주택 관리 검토</p>
-          <h1 className="mt-5 font-serif text-5xl leading-tight tracking-normal text-primary-foreground md:text-6xl">아파트감사</h1>
+          <p className="text-sm text-gold">바른집행 · 입주 후 공동주택 관리 검토</p>
+          <h1 className="mt-5 font-serif text-5xl leading-tight tracking-normal text-primary-foreground md:text-6xl">아파트 외부감사</h1>
           <p className="mt-6 max-w-2xl text-2xl leading-relaxed text-primary-foreground">입주민의 관리비와 공동 자산,<br />근거와 절차로 확인합니다.</p>
-          <p className="mt-5 max-w-xl text-base leading-relaxed text-primary-foreground/80">재건축·재개발 조합 감독과 별도로, 이미 입주한 아파트의 관리비·장기수선충당금·계약 및 지출을 독립적인 관점에서 검토합니다.</p>
+          <p className="mt-5 max-w-xl text-base leading-relaxed text-primary-foreground/80">재건축·재개발 조합감사와 대상·자료·보고 체계가 다른 독립 서비스입니다. 이미 입주한 아파트의 관리비·장기수선충당금·계약 및 지출을 외부의 시각에서 검토합니다.</p>
           <Button asChild size="lg" className="mt-8 h-12 bg-gold text-gold-foreground hover:bg-gold/90">
-            <Link to="/contact">아파트감사 상담 신청 <ArrowRight /></Link>
+            <Link to="/contact">아파트 외부감사 상담 신청 <ArrowRight /></Link>
           </Button>
         </div>
       </section>
