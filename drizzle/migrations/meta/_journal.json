@@ -15,6 +15,20 @@
       "when": 1794395910368,
       "tag": "0001_add_service_type_to_contact_inquiries",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796553869543,
+      "tag": "0002_tighten_inquiry_insert_policy",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796553900543,
+      "tag": "0003_fix_inquiry_service_values",
+      "breakpoints": true
     }
   ]
 }
