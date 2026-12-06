@@ -28,6 +28,7 @@ export type Database = {
           service_type: string | null
           stage: string | null
         }
+        ComputedFields: never
         Insert: {
           contact_name: string
           created_at?: string
@@ -58,19 +59,20 @@ export type Database = {
       }
       site_content: {
         Row: {
-          content: Json
+          content: NonNullable<Json>
           id: string
           section_key: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
-          content?: Json
+          content?: NonNullable<Json>
           id?: string
           section_key: string
           updated_at?: string
         }
         Update: {
-          content?: Json
+          content?: NonNullable<Json>
           id?: string
           section_key?: string
           updated_at?: string
@@ -81,21 +83,22 @@ export type Database = {
         Row: {
           changed_at: string
           changed_by: string | null
-          content: Json
+          content: NonNullable<Json>
           id: string
           section_key: string
         }
+        ComputedFields: never
         Insert: {
           changed_at?: string
           changed_by?: string | null
-          content: Json
+          content: NonNullable<Json>
           id?: string
           section_key: string
         }
         Update: {
           changed_at?: string
           changed_by?: string | null
-          content?: Json
+          content?: NonNullable<Json>
           id?: string
           section_key?: string
         }
@@ -107,6 +110,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
