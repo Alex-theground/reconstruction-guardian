@@ -90,7 +90,7 @@ function AdminDashboard() {
       const { error } = await supabase
         .from("site_content")
         .upsert(
-          { section_key: key, content: content as Json, updated_at: new Date().toISOString() },
+          { section_key: key, content: (content as Json) ?? {}, updated_at: new Date().toISOString() } as never,
           { onConflict: "section_key" }
         );
       if (error) throw error;

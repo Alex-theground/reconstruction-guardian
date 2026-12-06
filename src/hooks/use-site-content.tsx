@@ -42,7 +42,7 @@ export function useSiteContent<T = Record<string, unknown>>(sectionKey: string) 
     const { error } = await supabase
       .from("site_content")
       .upsert(
-        { section_key: sectionKey, content: newContent as unknown as Json, updated_at: new Date().toISOString() },
+        { section_key: sectionKey, content: (newContent as unknown as Json) ?? {}, updated_at: new Date().toISOString() } as never,
         { onConflict: "section_key" }
       );
     if (error) throw error;
