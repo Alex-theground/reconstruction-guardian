@@ -10,7 +10,6 @@ const nav = [
   { to: "/cases", label: "왜 필요한가" },
   { to: "/simulator", label: "손실 시뮬레이터" },
   { to: "/association-audit", label: "조합감사" },
-  { to: "/apartment-audit", label: "아파트 외부감사" },
   { to: "/process", label: "조합감사 절차" },
   { to: "/contract", label: "조합감사 계약" },
   { to: "/contact", label: "문의" },
