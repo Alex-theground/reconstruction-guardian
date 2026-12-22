@@ -43,6 +43,7 @@ function ContactPage() {
           stage: String(form.get("stage") || ""),
           households: String(form.get("households") || ""),
           message: String(form.get("message") || ""),
+          trap: String(form.get("trap") || ""),
         },
       });
       setSubmitted(true);
@@ -102,6 +103,14 @@ function ContactPage() {
                   </div>
                 ) : (
                   <form onSubmit={handleSubmit} className="space-y-6">
+                    <input
+                      type="text"
+                      name="trap"
+                      className="hidden"
+                      tabIndex={-1}
+                      autoComplete="off"
+                      aria-hidden="true"
+                    />
                     <h3 className="font-serif text-2xl">상담 신청서</h3>
 
                     {error && (
